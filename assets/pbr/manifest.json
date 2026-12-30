@@ -1,0 +1,174 @@
+{
+  "hdris": {
+    "morning": {
+      "id": "kloofendal_48d_partly_cloudy_puresky",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+      "bytes": 1435119,
+      "license": "CC0"
+    },
+    "sunset": {
+      "id": "venice_sunset",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/venice_sunset_1k.hdr",
+      "bytes": 1440400,
+      "license": "CC0"
+    },
+    "monsoon": {
+      "id": "overcast_soil_puresky",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/overcast_soil_puresky_1k.hdr",
+      "bytes": 1195816,
+      "license": "CC0"
+    },
+    "night": {
+      "id": "moonless_golf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/moonless_golf_1k.hdr",
+      "bytes": 1672754,
+      "license": "CC0"
+    }
+  },
+  "textures": {
+    "grass": {
+      "id": "leafy_grass",
+      "license": "CC0",
+      "maps": {
+        "col": 69500,
+        "nor": 129136,
+        "rgh": 4148
+      }
+    },
+    "soil": {
+      "id": "red_laterite_soil_stones",
+      "license": "CC0",
+      "maps": {
+        "col": 30920,
+        "nor": 130970,
+        "rgh": 32442
+      }
+    },
+    "mud": {
+      "id": "brown_mud_03",
+      "license": "CC0",
+      "maps": {
+        "col": 46042,
+        "nor": 126906,
+        "rgh": 49822
+      }
+    },
+    "asphalt": {
+      "id": "asphalt_02",
+      "license": "CC0",
+      "maps": {
+        "col": 71174,
+        "nor": 91388,
+        "rgh": 61738
+      }
+    },
+    "concrete": {
+      "id": "concrete_floor_worn_001",
+      "license": "CC0",
+      "maps": {
+        "col": 5704,
+        "nor": 6280,
+        "rgh": 17764
+      }
+    },
+    "plaster": {
+      "id": "painted_plaster_wall",
+      "license": "CC0",
+      "maps": {
+        "col": 7852,
+        "nor": 36126,
+        "rgh": 808
+      }
+    },
+    "brick": {
+      "id": "red_brick_03",
+      "license": "CC0",
+      "maps": {
+        "col": 49106,
+        "nor": 69912,
+        "rgh": 13754
+      }
+    },
+    "roof": {
+      "id": "clay_roof_tiles_02",
+      "license": "CC0",
+      "maps": {
+        "col": 40830,
+        "nor": 78874,
+        "rgh": 5254
+      }
+    },
+    "bark": {
+      "id": "bark_brown_02",
+      "license": "CC0",
+      "maps": {
+        "col": 65232,
+        "nor": 112974,
+        "rgh": 23652
+      }
+    },
+    "rock": {
+      "id": "aerial_rocks_02",
+      "license": "CC0",
+      "maps": {
+        "col": 60760,
+        "nor": 107872,
+        "rgh": 34104
+      }
+    },
+    "tin": {
+      "id": "rusty_corrugated_iron",
+      "license": "CC0",
+      "maps": {
+        "col": 14406,
+        "nor": 10996,
+        "rgh": 2268
+      }
+    },
+    "cobble": {
+      "id": "cobblestone_floor_04",
+      "license": "CC0",
+      "maps": {
+        "col": 45320,
+        "nor": 76652,
+        "rgh": 40938
+      }
+    },
+    "wood": {
+      "id": "rough_wood",
+      "license": "CC0",
+      "maps": {
+        "col": 39626,
+        "nor": 54100,
+        "rgh": 4390
+      }
+    },
+    "mossybrick": {
+      "id": "mossy_brick",
+      "license": "CC0",
+      "maps": {
+        "col": 23328,
+        "nor": 98206,
+        "rgh": 2044
+      }
+    },
+    "tile": {
+      "id": "floor_tiles_06",
+      "license": "CC0",
+      "maps": {
+        "col": 14986,
+        "nor": 2088,
+        "rgh": 2058
+      }
+    },
+    "sandstone": {
+      "id": "sandstone_blocks_05",
+      "license": "CC0",
+      "maps": {
+        "col": 59420,
+        "nor": 118318,
+        "rgh": 5636
+      }
+    }
+  }
+}
